@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Interativo</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- Google FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="menu">
+        <div class="logo">
+            Port<strong>fólio</strong>
+        </div>
+        <div class="logo2">
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">Sobre</a>
+                <a href="#">Serviços</a>
+            </nav>
+        </div>
+    </header>
+
+        <section class="intro">
+            <div class="texto">
+                <p class="ola">Olá, eu sou<abbr title="Barros">...</abbr></p>
+                <h1>Rafaela <strong>Barros</strong></h1>
+                <p>Sou a Rafa Barros, designer gráfica apaixonada por transformar ideias em imagens que contam
+                    histórias. Minha inspiração vem do equilíbrio entre criatividade e estratégia; acredito que um bom
+                    design não é apenas bonito, mas também comunica com clareza e emoção.</p>
+                <button id="openModal">
+                    Leia mais
+                </button>
+
+                <section class="sobre">
+                    <details>
+                        <summary>Sobre mim</summary>
+                        <p>Aqui você pode saber mais sobre minha experiência profissional e como o design me inspira a
+                            cada dia!</p>
+                        <a href="https://www.designi.com.br/">Saiba mais</a>
+                    </details>
+                </section>
+            </div>
+            <div class="imagem">
+                <img src="./img/principal-convertido-de-png.svg" alt="Rafa">
+            </div>
+        </section>
+
+        <dialog id="modalDialog">
+            <h2>Sobre a Rafa</h2>
+            <p>Rafa é uma designer gráfica com mais de 5 anos de experiência em design digital e branding. Ela tem um
+                olhar apurado para detalhes e um talento único em transformar conceitos abstratos em designs
+                impactantes.</p>
+            <button id="closeModal">Fechar</button>
+        </dialog>
+
+        <section class="mapa">
+            <h2>Veja meus trabalhos</h2>
+            <div class="figma">
+                <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="400" height="450"
+                src="https://embed.figma.com/design/JJI0H1Q7AS2GPEywAaNkV6/Untitled?node-id=0-1&embed-host=share"
+                allowfullscreen></iframe>
+
+                <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="400" height="450" src="https://embed.figma.com/design/1xRvNXRTgnes8VZesCdMVp/Elevate-Your-Oline?node-id=0-1&embed-host=share" allowfullscreen></iframe>
+
+                <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="400" height="450" src="https://embed.figma.com/design/4ubiybbhP6WqE3ehB8qpcT/simple-web-design--Community-?node-id=0-1&embed-host=share" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section class="canvas-section">
+            <h2>Meus projetos</h2>
+            <main>
+            <div>
+                <h4>HTML e CSS Responsivo</h4>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam quos non omnis voluptatibus accusamus
+                    animi, fuga dignissimos eaque eveniet voluptatem.</p>
+            </div>
+            <div>
+                <h4>Figma</h4>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam quos non omnis voluptatibus accusamus
+                    animi, fuga dignissimos eaque eveniet voluptatem.</p>
+            </div>
+            <div>
+                <h4>JavaScript</h4>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam quos non omnis voluptatibus accusamus
+                    animi, fuga dignissimos eaque eveniet voluptatem.</p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
